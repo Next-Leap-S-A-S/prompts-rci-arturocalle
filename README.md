@@ -4,6 +4,8 @@ Herramienta de apoyo para la capacitación en escritura de prompts bajo la
 metodología **Rol · Contexto · Instrucción**, adaptada al trabajo del área
 jurídica de Arturo Calle.
 
+**Publicado en:** https://next-leap-s-a-s.github.io/prompts-rci-arturocalle/
+
 ## Qué contiene
 
 - **Biblioteca** — 36 prompts listos para usar, 9 por cada una de las 4 áreas
