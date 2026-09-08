@@ -56,6 +56,18 @@ Cada prompt es un objeto `{a, t, r, c, i, mal, por, tip}`: área, título, rol,
 contexto, instrucción, prompt "antes", por qué falla y tip. Los marcadores
 editables se escriben entre corchetes: `[plazo]`.
 
+## Agentes con Snowflake Cortex Agents
+
+Además del `index.html` de prompts, el repo tiene una segunda página:
+`agentes-cortex-arturocalle.html`, publicada en
+https://next-leap-s-a-s.github.io/prompts-rci-arturocalle/agentes-cortex-arturocalle.html
+
+Enseña a armar un agente de IA en **Snowflake Cortex Agents**, con el mismo
+marco Rol · Contexto · Instrucción, y ejemplos de instrucciones para las
+4 áreas de la Dirección Jurídica (Laboral, Contratos, Vigilancia en
+Propiedad Intelectual, Corporativo). Mismo formato autocontenido, con la
+foto de fachada y el logo de `src/assets`.
+
 ## Manejo de información
 
 Los prompts están diseñados para trabajar con información anonimizada. Antes
